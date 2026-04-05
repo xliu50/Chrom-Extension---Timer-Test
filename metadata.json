@@ -1,0 +1,5 @@
+{
+  "name": "Web Timer Extension",
+  "description": "A Chrome extension with a floating in-page timer and detailed history tracking.",
+  "requestFramePermissions": []
+}
